@@ -1,17 +1,17 @@
 [component]
 name = "hostname"
-tier = 2
-stability = "scaffold"
+tier = 1
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS hostname component"
-upstream = []
+description = "System hostname tool: get/set nodename and NIS domain, FQDN/alias/IP display, progname dispatch for domainname-family aliases"
+upstream = ["netkit-hostname"]
 
 [contract]
-provides = ["component"]
+provides = ["hostname", "sigmaos-hostname", "hostname-tool"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "24 tests green; output byte-identical to Debian hostname 3.25 across 18 flag/error combos (only prog-name branding differs)"
+next_milestone = "NIS/YP protocol domain lookup (currently getdomainname approximation)"

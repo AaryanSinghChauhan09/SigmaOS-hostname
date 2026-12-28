@@ -1,24 +1,24 @@
 [package]
-name = "hostname"
+name = "sigmaos-hostname"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS component: hostname"
-repository = "https://github.com/AaryanSinghChauhan09/hostname"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-hostname"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "hostname_lib"
+name = "sigmaos_hostname_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
 thiserror = "1.0"
-log = "0.4"
+libc = "0.2"
 
 [dev-dependencies]
 pretty_assertions = "1.4"
