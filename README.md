@@ -1,4 +1,4 @@
-# sigmaos-hostname
+# sigmaos-SigmaOS-hostname
 
 System hostname tool for SigmaOS — a faithful Rust port of the
 netkit/Debian `hostname(1)` implementation.
