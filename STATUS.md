@@ -1,4 +1,4 @@
-# STATUS — sigmaos-SigmaOS-hostname
+# STATUS — sigmaos-hostname
 
 **Status:** Beta — implemented, tested, verified against reference.
 
