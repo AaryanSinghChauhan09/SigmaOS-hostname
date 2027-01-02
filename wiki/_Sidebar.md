@@ -1,6 +1,7 @@
 ## SigmaOS-hostname
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hostname — Development Plan
 - [hostname_Wiki](hostname_Wiki.md) — SigmaOS-hostname Component Wiki
 
 ## Fleet
